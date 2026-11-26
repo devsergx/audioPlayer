@@ -220,7 +220,6 @@ input[type="range"]::-moz-range-thumb {
 	background-color: var(--bg-card);
 	border-radius: var(--radius-lg);
 	padding: 24px;
-	max-height: 612px;
 	box-shadow: 0 16px 40px rgba(0, 0, 0, 0.4);
 }
 
@@ -235,6 +234,13 @@ input[type="range"]::-moz-range-thumb {
 	display: flex;
 	flex-direction: column;
 	gap: 8px;
+}
+
+@media (width <= 720px) {
+	.playlist-section__list {
+		max-height: 300px;
+		overflow: auto;
+	}
 }
 
 /* Стили для будущих пунктов плейлиста */

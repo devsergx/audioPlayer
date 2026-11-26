@@ -4,8 +4,12 @@
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 		<title>Music Player</title>
-		<link rel="icon" type="image/x-icon" href="./assets/icons/favicon.ico">
+		<!-- favicon for safari / old browsers -->
+		<link rel="icon" href="/assets/icons/favicon.ico" sizes="any">
+		<!-- favicon for chrome -->
+		<link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml" />
 		<link rel="stylesheet" href="./css/index.css" />
+		<script type="module" src="./js/index.js"></script>
 	</head>
 	<body>
 		<main class="player-app">
@@ -114,7 +118,5 @@
 				</ul>
 			</aside>
 		</main>
-
-		<script type="module" src="./js/index.js"></script>
 	</body>
 </html>

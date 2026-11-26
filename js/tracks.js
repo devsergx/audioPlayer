@@ -5,7 +5,7 @@ const playlist = [
 		title: "Lost in the City Lights",
 		artist: "Cosmo Sheldrake",
 		src: "./assets/audio/track-1.mp3",
-		cover: "./assets/images/cover-1.jpg",
+		cover: "./assets/images/lost-in-the-city-lights.png",
 		duration: 192,
 	},
 	{
@@ -13,7 +13,7 @@ const playlist = [
 		title: "Forest Lullaby",
 		artist: "Lesfm",
 		src: "./assets/audio/track-2.mp3",
-		cover: "./assets/images/cover-2.jpg",
+		cover: "./assets/images/forest-lullaby.png",
 		duration: 138,
 	},
 	{
@@ -21,7 +21,7 @@ const playlist = [
 		title: "Signal Pulse",
 		artist: "KROMA",
 		src: "./assets/audio/track-3.mp3",
-		cover: "./assets/images/cover-3.jpg",
+		cover: "./assets/images/signal-pulse.png",
 		duration: 147,
 	},
 	{
@@ -29,7 +29,7 @@ const playlist = [
 		title: "Moments",
 		artist: "SAGI & PLVTINA",
 		src: "./assets/audio/track-4.mp3",
-		cover: "./assets/images/cover-1.jpg",
+		cover: "./assets/images/moments.png",
 		duration: 193,
 	},
 	{
@@ -37,7 +37,7 @@ const playlist = [
 		title: "DOPE GAME",
 		artist: "SYCHO",
 		src: "./assets/audio/track-5.mp3",
-		cover: "./assets/images/cover-2.jpg",
+		cover: "./assets/images/dope-game.png",
 		duration: 194,
 	},
 	{
@@ -45,7 +45,7 @@ const playlist = [
 		title: "Lost In the Dark",
 		artist: "Lukas Goss & Jessi Woodruff",
 		src: "./assets/audio/track-6.mp3",
-		cover: "./assets/images/cover-3.jpg",
+		cover: "./assets/images/lost-in-the-dark.png",
 		duration: 177,
 	},
 	{
@@ -53,23 +53,15 @@ const playlist = [
 		title: "They Want A Freak",
 		artist: "KARTER DARK, Devilish Trio",
 		src: "./assets/audio/track-7.mp3",
-		cover: "./assets/images/cover-1.jpg",
+		cover: "./assets/images/they-want-a-freak.png",
 		duration: 221,
-	},
-	{
-		id: 8,
-		title: "Dead Presidents ||",
-		artist: "Jay-Z",
-		src: "./assets/audio/track-8.mp3",
-		cover: "./assets/images/cover-2.jpg",
-		duration: 265,
 	},
 	{
 		id: 9,
 		title: "One Chance",
 		artist: "INTERWORLD, MoonDeity",
 		src: "./assets/audio/track-9.mp3",
-		cover: "./assets/images/cover-3.jpg",
+		cover: "./assets/images/one-chance.png",
 		duration: 131,
 	},
 ];
